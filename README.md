@@ -79,7 +79,7 @@ endmodule
  
         #10 $finish;
     end
-endmodule
+    endmodule
 
 
 ### Truth Table
